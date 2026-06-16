@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Мониторинг на електроенергия"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1F2937"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Текущ ток"
+                android:textSize="16sp"
+                android:textColor="#6B7280" />
+
+            <TextView
+                android:id="@+id/currentText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ток: 0.00 A"
+                android:textSize="34sp"
+                android:textStyle="bold"
+                android:textColor="#111827" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Активна мощност"
+                android:textSize="16sp"
+                android:textColor="#6B7280" />
+
+            <TextView
+                android:id="@+id/powerText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Мощност: 0.0 W"
+                android:textSize="34sp"
+                android:textStyle="bold"
+                android:textColor="#111827" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:text="НОРМАЛНО СЪСТОЯНИЕ"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            android:background="#22C55E"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/relayText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Реле: ВКЛЮЧЕНО"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:textColor="#374151"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/resetButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="ВКЛЮЧИ РЕЛЕТО"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>
